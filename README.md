@@ -211,6 +211,16 @@ claude-work-visualized/
 - **Size limit:** a scan covers at most 2,000 entries, 12 levels deep.
 - **Colours:** tuned for dark terminal themes.
 
+## More by Grzegorz Sierocki
+
+Find all my work at [sierock.com](https://sierock.com/).
+
+- [Equivaleat](https://equivaleat.sierock.com/): find food swaps that fit your allergies and diet
+- [Local Transcriber](https://transcript.sierock.com/): record meetings and transcribe them on your own device
+- [Claude mode for PM](https://github.com/GrzeskoByte/claude-for-PM): plan sprints and delegate work to agents in Claude Code
+- [Claude Gambler](https://github.com/GrzeskoByte/claude-casino): a pixel-art slot machine that spins while Claude works
+- [OmaGrid](https://github.com/GrzeskoByte/OmaGrid): keyboard-only mouse control for Omarchy (Hyprland)
+
 ## License
 
 [MIT](LICENSE) © 2026 Grzegorz Sierocki
